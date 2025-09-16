@@ -1,0 +1,51 @@
+{
+  "name": "newman-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for running Postman collections with Newman",
+  "main": "server.js",
+  "bin": {
+    "newman-mcp": "./server.js"
+  },
+  "files": [
+    "server.js",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node --no-deprecation server.js",
+    "prepublishOnly": "echo 'Publishing newman-mcp...'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "postman",
+    "newman",
+    "api-testing",
+    "collection-runner",
+    "testing"
+  ],
+  "author": "Sang Dang",
+  "license": "ISC",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sangdang/newman-mcp.git"
+  },
+  "homepage": "https://github.com/sangdang/newman-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/sangdang/newman-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "newman": "^6.2.1"
+  },
+  "packageManager": "pnpm@10.16.1+sha512.0e155aa2629db8672b49e8475da6226aa4bdea85fdcdfdc15350874946d4f3c91faaf64cbdc4a5d1ab8002f473d5c3fcedcd197989cf0390f9badd3c04678706",
+  "devDependencies": {
+    "@types/newman": "^5.3.6",
+    "@types/node": "^24.5.0",
+    "typescript": "^5.9.2"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "newman-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for running Postman collections with Newman",
   "main": "server.js",
   "bin": {
@@ -29,11 +29,11 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sangdang/newman-mcp.git"
+    "url": "https://github.com/sangdth/newman-mcp.git"
   },
-  "homepage": "https://github.com/sangdang/newman-mcp#readme",
+  "homepage": "https://github.com/sangdth/newman-mcp#readme",
   "bugs": {
-    "url": "https://github.com/sangdang/newman-mcp/issues"
+    "url": "https://github.com/sangdth/newman-mcp/issues"
   },
   "engines": {
     "node": ">=18.0.0"

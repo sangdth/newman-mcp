@@ -11,15 +11,40 @@ A Model Context Protocol (MCP) server that enables running Postman collections u
 
 ## Installation
 
+### Global Installation
 ```bash
 npm install -g newman-mcp
 ```
 
+### Using npx (Recommended for Cursor)
+No installation required - use directly with npx:
+
+```bash
+npx newman-mcp
+```
+
 ## Usage
 
-### As an MCP Server
+### In Cursor IDE
 
-Configure this server in your MCP client (e.g., Claude Desktop) by adding it to your MCP configuration:
+1. Open Cursor settings (Cmd/Ctrl + ,)
+2. Go to "Features" → "Model Context Protocol"
+3. Add a new MCP server with the following configuration:
+
+```json
+{
+  "mcpServers": {
+    "newman-mcp": {
+      "command": "npx",
+      "args": ["newman-mcp"]
+    }
+  }
+}
+```
+
+### In Other MCP Clients (Claude Desktop, etc.)
+
+Configure this server in your MCP client by adding it to your MCP configuration:
 
 ```json
 {
@@ -79,7 +104,7 @@ The tool returns a JSON object containing:
 
 ```bash
 # Clone the repository
-git clone https://github.com/sangdang/newman-mcp.git
+git clone https://github.com/sangdth/newman-mcp.git
 cd newman-mcp
 
 # Install dependencies
@@ -111,4 +136,4 @@ ISC
 
 ## Issues
 
-Report issues and feature requests on [GitHub Issues](https://github.com/sangdang/newman-mcp/issues).
+Report issues and feature requests on [GitHub Issues](https://github.com/sangdth/newman-mcp/issues).
